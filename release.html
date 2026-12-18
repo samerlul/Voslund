@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b100f">
+  <meta name="referrer" content="no-referrer">
+  <title>Windows release notes · Voslund 0.1.0-dev.13</title>
+  <meta name="description" content="Windows x64 release notes for Voslund dev.13, including test results, account status, and package checksums.">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/mark.png" width="44" height="44" alt="">Voslund</a>
+    <a class="back" href="index.html">← Overview</a>
+  </div></header>
+  <main class="wrap release">
+    <div class="release-title">
+      <div class="build">Windows x64 <span></span> 18 December 2026</div>
+      <h1>Voslund <span>0.1.0-dev.13</span></h1>
+      <p>This unsigned development build focuses on large libraries. Microsoft sign-in and Play are disabled. There’s no public installer yet.</p>
+    </div>
+    <div class="release-body">
+      <aside aria-label="Release contents">
+        <a href="#changes">What changed</a>
+        <a href="#checks">Test results</a>
+        <a href="#accounts">Account access</a>
+        <a href="#limits">Current limits</a>
+        <a href="#packages">Package checks</a>
+      </aside>
+      <div class="notes">
+        <section id="changes">
+          <h2>What changed</h2>
+          <p>When a search returns more than 24 matches, Voslund draws the rows you can see, plus one row above and below. In a 1280 × 800 window, Voslund loaded 12 cards while keeping all 250 instances searchable.</p>
+          <p>Switching between grid and list keeps your search and focus in place. After an edit or a pin, the launcher can return focus to the same instance, even if its row moved.</p>
+          <img class="release-image" src="assets/grid.png" width="1280" height="800" alt="The development library showing 250 configured instances and the first three pinned">
+          <p>The editor and other less-used screens load when opened. When minimized, Voslund asks WebView2 to use less memory while work continues. It restores the normal target when the window returns. Older runtimes can ignore that request.</p>
+          <p>Voslund was ready in 475.2 ms at the median across 20 warm starts with an empty library. In a separate test with 250 configured instances, the library grid opened in 9.9 ms at the median.</p>
+          <a class="text-link" href="performance.html">See the launcher speed comparison <span>→</span></a>
+        </section>
+        <section id="checks">
+          <h2>Test results</h2>
+          <p>Two scoped type checks, 42 frontend tests, and 174 native tests passed. Eight optional native tests were skipped. Smoke tests covered nine views, a new welcome screen, and an existing test profile.</p>
+          <h3>What the isolated tests covered</h3>
+          <ul>
+            <li>Creating, editing, copying, pinning, archiving, and restoring local instances in grid and list views.</li>
+            <li>Finding the last of 250 instances, returning keyboard focus, and resizing the library from 1280 to 760 pixels and back.</li>
+            <li>Installing and repairing files, selecting managed Java, and configuring Fabric, Forge, NeoForge, and Quilt.</li>
+            <li>Discovering and installing Modrinth content, inspecting an import before copying it, and preserving the source.</li>
+            <li>Recovering from interrupted installs and imports, handling SQLite capacity errors, and checking the offline cache.</li>
+          </ul>
+          <p>Voslund keeps game files and the library database on the computer. The desktop interface sends requests to native code, which performs file operations and returns the updated library. Search and navigation run locally.</p>
+        </section>
+        <section id="accounts">
+          <h2>Microsoft account access</h2>
+          <p>Voslund is an independent Minecraft: Java Edition launcher. Microsoft and Xbox services are used for game ownership checks and player profiles. Live sign-in is disabled in dev.13.</p>
+          <p>Tests used simulated service responses for Microsoft, Xbox, and Minecraft. They covered denied ownership, switching accounts, running a Java test process, and removing sensitive data from diagnostics.</p>
+          <p>Azure registration alone does not establish Minecraft API access. Approval remains unconfirmed. The website has no sign-in form and never asks for your Microsoft password. See the <a href="privacy.html">privacy policy</a> for how the website and launcher handle data.</p>
+        </section>
+        <section id="limits">
+          <h2>Current limits</h2>
+          <p>Live consent, ownership, and gameplay remain unverified. Clean Windows installation, upgrades, removal, and recovery on full physical drives have yet to be verified for this build.</p>
+          <p>The two passing type checks covered specific parts of the launcher. Project-wide checks still have outstanding failures. Public report sharing is unavailable.</p>
+        </section>
+        <section id="packages">
+          <h2>Package checks</h2>
+          <p>The archive passed its integrity check. The installer payload matched the standalone executable after accounting for a packaging marker. The checksums identify these exact development artifacts. They do not certify a publisher or make the files a public release.</p>
+          <a class="text-link" href="Voslund-0.1.0-dev.13-SHA256SUMS.txt" download>Download SHA-256 checksums ↓</a>
+          <h3>For existing development builds</h3>
+          <p>Back up important worlds, save edits, and close the launcher before an upgrade. Keep the original library directory in place. Earlier installations may use the Veyra folder name. Voslund keeps that location so it can find existing instances.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer><div class="wrap"><div class="footlinks"><a href="index.html">Voslund</a><a href="performance.html">Benchmarks</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+  <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b100f">
+  <meta name="description" content="Explore Voslund, an independent Minecraft: Java Edition launcher in development for Windows x64. See its local instance library, mod support, and import tools.">
+  <meta name="referrer" content="no-referrer">
+  <title>Voslund — Minecraft: Java Edition launcher for Windows</title>
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="speed.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#overview">Skip to overview</a>
+  <header>
+    <div class="wrap bar">
+      <a href="#overview" class="brand"><img src="assets/mark.png" width="44" height="44" alt="">Voslund</a>
+      <nav id="nav" aria-label="Main">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#performance">Performance</a>
+        <a href="#screenshots">Launcher</a>
+        
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#status" class="status"><span></span>In development</a>
+      <button type="button" class="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section id="overview" class="hero" aria-label="Voslund overview" data-world="0">
+      <div class="scenery" aria-hidden="true">
+        <img src="assets/aurora.webp" alt="" width="1983" height="793" fetchpriority="high" class="active">
+        <img src="assets/canyon.webp" alt="" width="1983" height="793" fetchpriority="low">
+        <img src="assets/pinewood.webp" alt="" width="1983" height="793" fetchpriority="low">
+        <div class="glints"></div>
+      </div>
+      <div class="wrap intro">
+        <div class="build">
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zM11 11h9v9h-9z"/></svg>
+          Windows x64 <span></span> v0.1.0-dev.13
+        </div>
+        <h1 aria-label="Voslund"><svg viewBox="6 30 244 207" class="letter" aria-hidden="true">
+  <path fill="#EAB981" d="M128 35C133 54 135 56 153 62C135 68 133 70 128 89C123 70 121 68 103 62C121 56 123 54 128 35Z"/>
+  <path fill="#26966B" d="M7 44Q24 55 56 55H69L128 161 187 55H200Q232 55 249 44C217 111 166 191 128 235C90 191 39 111 7 44Z"/>
+  <path fill="#72DDB0" d="M7 44Q24 55 56 55H69L94 100Q57 115 55 133Q24 81 7 44Z"/>
+  <path fill="#72DDB0" d="M77 166Q62 132 106 122L128 161 113 184 103 170 99 176 90 158 81 172Z"/>
+  <path fill="#72DDB0" d="M153 116C190 99 224 86 249 44Q237 69 219 99Q191 133 134 150Z"/>
+  <path fill="#72DDB0" d="M139 190 151 171 157 178 168 158 175 171 162 190Z"/>
+  </svg><span>oslund</span></h1>
+        <p>An independent Minecraft: Java Edition launcher for Windows. Organize your instances, discover mods on Modrinth, and bring your existing setups along.</p>
+        <div class="actions">
+          <a class="btn primary" href="#screenshots">Tour the launcher<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="btn" href="#performance"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10m8 10V4m8 16v-7"/></svg>Speed tests</a>
+        </div>
+        <div class="release-link">Sign-in and Play disabled · <a href="release.html">Release notes</a></div>
+      </div>
+      <div class="wrap scene-tools" role="group" aria-label="Landscape controls">
+        <span class="location"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span aria-live="polite">Coastal Retreat</span></span>
+        <button class="bare prev" aria-label="Previous landscape"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button class="bare next" aria-label="Next landscape"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </section>
+    <section class="wrap block performance" id="performance" aria-labelledby="speed-heading">
+      <div class="results-intro">
+        <h2 id="speed-heading">Ready in 475.2 ms.</h2>
+        <p>Voslund took <strong>26% less time</strong> than Launcher A and <strong>37% less</strong> than Launcher B to become ready in our Windows test.</p>
+        <a class="text-link" href="performance.html">Explore the speed tests <span>→</span></a>
+      </div>
+      <div class="measures">
+        <div class="metric-select" role="group" aria-label="Choose a startup measurement">
+          <button aria-pressed="true">Ready time</button><button aria-pressed="false">First window</button><button aria-pressed="false">95th percentile</button>
+        </div>
+        <div class="plot" aria-live="polite" aria-atomic="true">
+          <div class="measure"><span>Voslund</span><div><i style="width:63.15%"></i></div><b>475.2 ms</b></div>
+          <div class="measure"><span>Launcher A</span><div><i style="width:85.55%"></i></div><b>643.8 ms</b></div>
+          <div class="measure"><span>Launcher B</span><div><i style="width:100.00%"></i></div><b>752.5 ms</b></div>
+          <p>Median time until the New instance button was visible and enabled. Lower is better.</p>
+        </div>
+      </div>
+      <div class="method">20 warm starts per launcher on the same Windows PC, signed out with empty libraries. Launcher A displayed an offline warning. Launcher B’s time includes dismissing its setup prompt. These are launcher timings, independent of Minecraft startup and gameplay.</div>
+    </section>
+    <section id="screenshots" class="wrap block tour">
+      <div class="tour-menu">
+        <h2>Inside Voslund</h2>
+        <div class="tabs" role="group" aria-label="Choose launcher screenshot">
+          <button aria-pressed="true" aria-controls="preview"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H15v-7H9v7H3z"/></svg><span>Home<small>Pin the packs you use most. Start a fresh instance, import a setup, or browse modpacks.</small></span></button>
+          <button aria-pressed="false" aria-controls="preview"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Grid view<small>Find a pack by name, loader, or version. This test library holds 250 instances.</small></span></button>
+          <button aria-pressed="false" aria-controls="preview"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></svg><span>Compact list<small>Compare game versions and mod counts side by side, even in a narrow window.</small></span></button>
+        </div>
+      </div>
+      <figure>
+        <button class="screen" aria-label="Enlarge screenshot" aria-haspopup="dialog">
+          <img id="preview" loading="lazy" src="assets/home.png" width="1280" height="800" alt="Voslund home showing Coastal Retreat and quick actions">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg>
+        </button>
+        <figcaption aria-live="polite">Home · Pinned instances and quick actions</figcaption>
+      </figure>
+      <dialog aria-label="Expanded launcher screenshot">
+        <div class="viewer"><img alt=""></div>
+        <div class="viewer-bar"><button class="prev bare" aria-label="Previous screenshot"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><span aria-live="polite"></span><button class="next bare" aria-label="Next screenshot"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        <button class="close bare" aria-label="Close preview" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+      </dialog>
+    </section>
+    <div class="wrap capabilities">
+      <div><img src="assets/blocks.svg" alt="" width="44" height="44"><h3>Your own setups</h3><p>Create, edit, and copy instances. Switch from grid to list without losing your search. Archive old packs and restore them when you want them back.</p></div>
+      <div><img src="assets/crystal.svg" alt="" width="44" height="44"><h3>Mods and managed Java</h3><p>Find and install Modrinth content, select a managed Java version, and set up Fabric, Forge, NeoForge, or Quilt. Install or repair game files for each setup.</p></div>
+      <div><img src="assets/chest.svg" alt="" width="44" height="44"><h3>Imports you can inspect</h3><p>Review compatible files before copying them. Your source stays in place. Recovery tests cover interrupted imports and installs, a full database, and the offline cache.</p></div>
+      <p>Verified with isolated test data in dev.13. <a href="release.html#checks">See what’s been tested</a></p>
+    </div>
+    <section id="faq" class="wrap block">
+      <h2>Common questions</h2>
+      <div class="questions">
+        <details id="status" open>
+          <summary>Can I download and play with Voslund yet?</summary>
+          <p>Voslund is in development for Windows x64. There’s no public download yet. Microsoft sign-in and Play are disabled while approval and live testing are pending. See the <a href="release.html">Windows release notes</a> for details on this build.</p>
+        </details>
+        <details>
+          <summary>What is an instance?</summary>
+          <p>It’s a separate Minecraft setup with its own game version, loader, and mods. Keep a vanilla survival setup alongside a Fabric pack, or copy an instance to try a change without touching the original.</p>
+        </details>
+        <details>
+          <summary>Which mods and loaders can I use?</summary>
+          <p>The development build supports Fabric, Forge, NeoForge, and Quilt. Browse Modrinth for mods and modpacks that match your game version and loader. You can also keep a separate vanilla instance.</p>
+        </details>
+        <details>
+          <summary>Can I bring my current setup with me?</summary>
+          <p>Preview a compatible setup, then copy it into Voslund. The original files stay in place. Back up your favorite worlds before testing a development build.</p>
+        </details>
+        <details>
+          <summary>Why does Minecraft require an account?</summary>
+          <p>Microsoft and Xbox services help verify access to Minecraft: Java Edition and retrieve your player profile. Live account access is disabled in this build. This website never asks you to sign in. <a href="release.html#accounts">Read about account access</a>.</p>
+        </details>
+        <details>
+          <summary>Where does Voslund keep my instances?</summary>
+          <p>The desktop launcher keeps its library and game files on your PC. You can review an import before it copies compatible files. See the <a href="privacy.html">privacy policy</a> for details.</p>
+        </details>
+        <details>
+          <summary>Can I play offline?</summary>
+          <p>Play is disabled in this build. The offline cache has passed isolated tests. Offline gameplay remains unverified.</p>
+        </details>
+        <details>
+          <summary>What does Windows x64 mean for me?</summary>
+          <p>The current package targets 64-bit Windows on Intel and AMD PCs. Tests ran on Windows 11. The test hardware in the <a href="performance.html">benchmark report</a> describes the machine used for measurements. Minimum requirements remain unconfirmed.</p>
+        </details>
+        <details>
+          <summary>Where can I get help?</summary>
+          <p>Voslund has no confirmed public support contact yet. Report sharing is unavailable. Keep account tokens, player identifiers, and unedited logs private.</p>
+        </details>
+        <details>
+          <summary>Is Voslund affiliated with Mojang or Microsoft?</summary>
+          <p>Voslund is an independent project. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="horizon" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="brand" href="#overview"><img src="assets/mark.png" width="36" height="36" alt="">Voslund</a>
+      <div class="footlinks"><a href="release.html">Release notes</a><a href="performance.html">Benchmarks</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="#overview">Back to top ↑</a></div>
+      <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    </div>
+  </footer>
+</body>
+</html>
